@@ -43,7 +43,12 @@ androidComponents {
 
 android {
   namespace = "com.larakelley.woodshed"
-  compileSdk = 37
+  // 37.1: Compose 1.13 needs its APIs.
+  compileSdk {
+    version = release(37) {
+      minorApiLevel = 1
+    }
+  }
   defaultConfig {
     applicationId = "com.larakelley.woodshed"
     minSdk = 26
