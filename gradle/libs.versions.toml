@@ -18,7 +18,7 @@ robolectric = "4.18.1"
 serializationJson = "1.13.0"
 spotless = "8.12.0"
 ktlint = "1.8.0"
-roborazzi = "1.79.0"
+roborazzi = "1.81.0"
 
 [libraries]
 # Built from the core submodule, which settings.gradle.kts includes, so it has no version of its own.
